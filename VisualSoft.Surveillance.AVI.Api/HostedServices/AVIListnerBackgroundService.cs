@@ -20,7 +20,10 @@ namespace VisualSoft.Surveillance.AVI.Api.HostedServices
         private const int CMD_MODE_RESPONSE = 5;
         private const byte HIGH = 0x01;
         private const byte LOW = 0x00;
-        private const byte GPIO = 0x03;
+        private const byte GPIO = 0x03; 
+        // GPIO = 0x04; for internal relay if rfid and 03 for external
+        // set the IO output mode on GPIO 4 using demo app.
+        // test the rfid relay using  short the  multileeter NO and COM
 
 
 
@@ -52,7 +55,7 @@ namespace VisualSoft.Surveillance.AVI.Api.HostedServices
                     if (_sio.bConnected && !_isProcessingTag)
                     {
                         //Health
-                        await CheckReaderHealthAsync();
+                        // await CheckReaderHealthAsync();
                         //_rcp.Address is the address of the reader
                         var pct = new ProtocolPacket(_rcp.Address, RcpBase.RCP_MM_READ_C_UII, RcpBase.RCP_MSG_CMD); //autoScannedpct
                          //var pct = new ProtocolPacket(_rcp.Address, RcpBase.RCP_IR_STRT_AUTO_READ_EX, RcpBase.RCP_MSG_CMD); //SingleReadpct but type is 2 in both cases
