@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisualSoft.Surveillance.AVI.Api", "VisualSoft.Surveillance.AVI.Api\VisualSoft.Surveillance.AVI.Api.csproj", "{026C953F-A656-4FEA-B586-23118D194EBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{026C953F-A656-4FEA-B586-23118D194EBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{026C953F-A656-4FEA-B586-23118D194EBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{026C953F-A656-4FEA-B586-23118D194EBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{026C953F-A656-4FEA-B586-23118D194EBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD0D1C5C-B829-4CC4-B33D-39C0F2086C95}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@VisualSoft.Surveillance.AVI.Api_HostAddress = http://localhost:5017
+
+GET {{VisualSoft.Surveillance.AVI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

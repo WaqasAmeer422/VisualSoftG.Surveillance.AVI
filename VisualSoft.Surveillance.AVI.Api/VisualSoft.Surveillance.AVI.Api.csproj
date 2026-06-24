@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Infrastructure\" />
+    <Folder Include="Middlewares\" />
+    <Folder Include="Models\" />
+    <Folder Include="Handler\" />
+    <Folder Include="Profiles\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="ADRcpLib">
+      <HintPath>..\dll\AnyCPU\ADRcpLib.dll</HintPath>
+    </Reference>
+    <Reference Include="ADSioLib">
+      <HintPath>..\dll\AnyCPU\ADSioLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
